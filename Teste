@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ferreira's AssisTech</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background-color: #0d47a1;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+    .card h2 {
+      color: #0d47a1;
+    }
+    footer {
+      background-color: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .whatsapp-btn:hover {
+      background-color: #1ebc59;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ronald Ferreira</h1>
+    <p>Técnico em Informática | Assistência Técnica Com Experiência</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Sobre mim</h2>
+      <p>Sou Técnico em Informática com formação de nível Técnico pelo IFAM - Campus Humaitá com e Experiência em grandes empresas do município. Tenho 21 anos, nascido no dia 10 de setembro de 2003 com grandes margens de conhecimentos específicos para Transformar o seu problema, em solução!</p>
+    </div>
+
+    <div class="card">
+      <h2>Serviços</h2>
+      <ul>
+        <li>🔧 Manutenção preventiva e corretiva</li>
+        <li>💽 Formatação e upgrade de sistemas</li>
+        <li>🛡️ Remoção de vírus e proteção de dados</li>
+        <li>🖥️ Montagem e configuração de Computadores</li>
+        <li>🌐 Suporte remoto e presencial</li>
+        <li>🔧 Diagnósticos Gratuitos</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Experiência</h2>
+      <p>Atuo na área de tecnologia há mais de 5 anos, com atendimento a residências, empresas e profissionais liberais. Tenho conhecimento em hardware, software, redes e suporte técnico, sempre atualizado com as melhores práticas do mercado.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contato</h2>
+      <p>Quer agendar um serviço ou tirar uma dúvida? Fale comigo pelo WhatsApp!</p>
+      <a class="whatsapp-btn" href="https://wa.me/97981095167" target="_blank">💬 Fale comigo</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Ronald Ferreira • Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
